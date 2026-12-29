@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "name": "PARQUE EOLICO",
+    "type": "plc-project"
+  },
+  "data": {
+    "dataTypes": [],
+    "globalVariableLists": [],
+    "pous": [],
+    "configuration": {
+      "resource": {
+        "tasks": [
+          {
+            "name": "task0",
+            "triggering": "Cyclic",
+            "interval": "T#20ms",
+            "priority": 1
+          }
+        ],
+        "instances": [
+          {
+            "name": "instance0",
+            "task": "task0",
+            "program": "main"
+          }
+        ],
+        "globalVariables": []
+      }
+    },
+    "libraries": [],
+    "debugVariables": {
+      "pous": {
+        "main": [
+          "Potencia_Total_kw",
+          "Tiempo_Viento",
+          "Modo_Viento_Auto",
+          "MB_Viento_x10",
+          "MB_Potencia_Total",
+          "MB_Marcha_Parque",
+          "MB_Averia_1",
+          "MB_Reset_1",
+          "MB_Est_1",
+          "MB_Est_2",
+          "MB_Est_3",
+          "MB_Est_4",
+          "MB_Est_5",
+          "MB_Pot_1",
+          "MB_Pot_2",
+          "MB_Pot_3",
+          "MB_Pot_4",
+          "MB_Pot_5",
+          "Viento_Parque",
+          "MB_RPM_1",
+          "MB_RPM_2",
+          "MB_RPM_3",
+          "MB_RPM_4",
+          "MB_RPM_5",
+          "MB_TEMP_1",
+          "MB_TEMP_2",
+          "MB_TEMP_3",
+          "MB_TEMP_4",
+          "MB_TEMP_5",
+          "MB_PITCH_1",
+          "MB_PITCH_2",
+          "MB_PITCH_3",
+          "MB_PITCH_4",
+          "MB_PITCH_5",
+          "MB_Averia_2",
+          "MB_Averia_3",
+          "MB_Averia_4",
+          "MB_Averia_5",
+          "MB_Reset_2",
+          "MB_Reset_3",
+          "MB_Reset_4",
+          "MB_Reset_5",
+          "Turbina_Aleatoria",
+          "MB_Averia_General",
+          "Ultimo_Cod_General"
+        ]
+      }
+    }
+  }
+}
